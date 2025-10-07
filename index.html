@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>تمارين الدوال في Python</title>
+    <style>
+      @media print {
+        body {
+          margin: 0;
+          padding: 20px;
+        }
+        .page-break {
+          page-break-after: always;
+        }
+        button {
+          display: none;
+        }
+      }
+
+      body {
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        max-width: 210mm;
+        margin: 0 auto;
+        padding: 20px;
+        background: #f5f5f5;
+        line-height: 1.8;
+      }
+
+      .container {
+        background: white;
+        padding: 40px;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+      }
+
+      h1 {
+        color: #2c3e50;
+        text-align: center;
+        border-bottom: 3px solid #3498db;
+        padding-bottom: 15px;
+        margin-bottom: 30px;
+      }
+
+      h2 {
+        color: #3498db;
+        background: #ecf0f1;
+        padding: 10px 15px;
+        border-right: 4px solid #3498db;
+        margin-top: 30px;
+      }
+
+      h3 {
+        color: #e74c3c;
+        margin-top: 20px;
+      }
+
+      .exercise {
+        background: #f8f9fa;
+        border: 1px solid #dee2e6;
+        border-radius: 8px;
+        padding: 20px;
+        margin: 20px 0;
+      }
+
+      .question {
+        background: #fff3cd;
+        border-right: 4px solid #ffc107;
+        padding: 15px;
+        margin: 15px 0;
+      }
+
+      .pseudocode {
+        background: #f8f9fa;
+        border: 2px solid #6c757d;
+        border-radius: 5px;
+        padding: 15px;
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        margin: 15px 0;
+        font-size: 15px;
+      }
+
+      .explanation {
+        background: #d1ecf1;
+        border-right: 4px solid #17a2b8;
+        padding: 15px;
+        margin: 15px 0;
+      }
+
+      .note {
+        background: #d4edda;
+        border-right: 4px solid #28a745;
+        padding: 15px;
+        margin: 15px 0;
+      }
+
+      .steps {
+        background: #e7f3ff;
+        padding: 15px;
+        border-radius: 5px;
+        margin: 15px 0;
+      }
+
+      ul,
+      ol {
+        margin: 10px 0;
+        padding-right: 30px;
+      }
+
+      li {
+        margin: 8px 0;
+      }
+
+      .print-btn {
+        background: #3498db;
+        color: white;
+        border: none;
+        padding: 15px 30px;
+        font-size: 16px;
+        border-radius: 5px;
+        cursor: pointer;
+        display: block;
+        margin: 20px auto;
+      }
+
+      .print-btn:hover {
+        background: #2980b9;
+      }
+
+      code {
+        background: #f4f4f4;
+        padding: 2px 6px;
+        border-radius: 3px;
+        font-family: "Courier New", monospace;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h1>تمارين الدوال في Python<br />مع الشرح الخوارزمي (Pseudocode)</h1>
+
+      <div class="note">
+        <strong>📚 ملاحظة:</strong> هذا الملف يحتوي على 7 تمارين مع شرح خوارزمي
+        مفصل لكل تمرين
+      </div>
+
+      <!-- التمرين الأول -->
+      <div class="exercise">
+        <h2>التمرين الأول: دالة بسيطة بدون معاملات</h2>
+
+        <div class="question">
+          <strong>❓ السؤال:</strong><br />
+          اكتب دالة تطبع رسالة ترحيب "مرحباً بك في برنامجنا!" عند استدعائها
+        </div>
+
+        <h3>الشرح الخوارزمي (Pseudocode):</h3>
+        <div class="pseudocode">
+          <strong>دالة</strong> الترحيب()
+          <strong>ابدأ</strong>
+          اطبع "مرحباً بك في برنامجنا!"
+          <strong>انتهى</strong>
+          <strong>نهاية الدالة</strong>
+
+          <strong>استدعي</strong> الترحيب()
+        </div>
+
+        <div class="explanation">
+          <strong>📖 الشرح:</strong>
+          <ol>
+            <li>نُعرّف دالة باسم <code>الترحيب</code> بدون أي معاملات</li>
+            <li>داخل الدالة، نطبع رسالة الترحيب</li>
+            <li>نستدعي الدالة لتنفيذها</li>
+          </ol>
+        </div>
+
+        <div class="steps">
+          <strong>🔄 خطوات التنفيذ:</strong>
+          <ul>
+            <li>البرنامج يبدأ التنفيذ</li>
+            <li>يتم تعريف الدالة <code>الترحيب()</code></li>
+            <li>عند استدعاء <code>الترحيب()</code>، يتم تنفيذ محتواها</li>
+            <li>تطبع الرسالة على الشاشة</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="page-break"></div>
+
+      <!-- التمرين الثاني -->
+      <div class="exercise">
+        <h2>التمرين الثاني: دالة مع معامل واحد</h2>
+
+        <div class="question">
+          <strong>❓ السؤال:</strong><br />
+          اكتب دالة تستقبل اسم المستخدم وتطبع رسالة ترحيب شخصية له
+        </div>
+
+        <h3>الشرح الخوارزمي (Pseudocode):</h3>
+        <div class="pseudocode">
+          <strong>دالة</strong> الترحيب_بالمستخدم(الاسم)
+          <strong>ابدأ</strong>
+          اطبع "مرحباً " + الاسم
+          <strong>انتهى</strong>
+          <strong>نهاية الدالة</strong>
+
+          <strong>استدعي</strong> الترحيب_بالمستخدم("أسامة")
+        </div>
+
+        <div class="explanation">
+          <strong>📖 الشرح:</strong>
+          <ol>
+            <li>
+              نُعرّف دالة باسم <code>الترحيب_بالمستخدم</code> تستقبل معامل واحد
+              <code>الاسم</code>
+            </li>
+            <li>نطبع رسالة ترحيب مع دمج اسم المستخدم</li>
+            <li>نستدعي الدالة ونمرر لها القيمة "أسامة"</li>
+          </ol>
+        </div>
+
+        <div class="steps">
+          <strong>🔄 تدفق البيانات:</strong>
+          <ul>
+            <li>المدخل: اسم المستخدم (الاسم = "أسامة")</li>
+            <li>المعالجة: دمج الاسم مع رسالة الترحيب</li>
+            <li>المخرج: طباعة الرسالة الكاملة</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="page-break"></div>
+
+      <!-- التمرين الثالث -->
+      <div class="exercise">
+        <h2>التمرين الثالث: دالة مع قيمة إرجاع</h2>
+
+        <div class="question">
+          <strong>❓ السؤال:</strong><br />
+          اكتب دالة تفحص كلمة المرور وترجع رسالة نجاح أو فشل تسجيل الدخول
+        </div>
+
+        <h3>الشرح الخوارزمي (Pseudocode):</h3>
+        <div class="pseudocode">
+          <strong>دالة</strong> فحص_كلمة_المرور(كلمة_المرور)
+          <strong>ابدأ</strong>
+          // 1. استقبال المعامل
+          <strong>اعلن</strong> النتيجة <strong>كـ</strong> نص // 2. معالجة
+          البيانات <strong>اذا</strong> كلمة_المرور == "1234"
+          <strong>اذاً</strong>
+          النتيجة = "تم تسجيل الدخول بنجاح"
+          <strong>والا</strong>
+          النتيجة = "فشل تسجيل الدخول"
+          <strong>نهاية الشرط</strong>
+
+          // 3. إرجاع النتيجة
+          <strong>ارجع</strong> النتيجة
+          <strong>انتهى</strong>
+          <strong>نهاية الدالة</strong>
+
+          // استدعاء الدالة وطباعة النتيجة المخرج =
+          <strong>استدعي</strong> فحص_كلمة_المرور("1234")
+          <strong>اطبع</strong> المخرج
+        </div>
+
+        <div class="explanation">
+          <strong>📖 الشرح:</strong>
+          <ol>
+            <li>
+              <strong>استقبال المعامل:</strong> الدالة تستقبل
+              <code>كلمة_المرور</code>
+            </li>
+            <li>
+              <strong>المعالجة:</strong> فحص إذا كانت كلمة المرور تساوي "1234"
+            </li>
+            <li>
+              <strong>الإرجاع:</strong> إرجاع النتيجة باستخدام <code>ارجع</code>
+            </li>
+          </ol>
+        </div>
+
+        <div class="steps">
+          <strong>🔄 مراحل التنفيذ:</strong>
+          <ul>
+            <li>استدعاء الدالة مع تمرير "1234"</li>
+            <li>مقارنة القيمة المُدخلة مع "1234"</li>
+            <li>تحديد النتيجة المناسبة</li>
+            <li>إرجاع النتيجة للمستدعي</li>
+            <li>طباعة النتيجة</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="page-break"></div>
+
+      <!-- التمرين الرابع -->
+      <div class="exercise">
+        <h2>التمرين الرابع: دالة فحص الحالة حسب العمر</h2>
+
+        <div class="question">
+          <strong>❓ السؤال:</strong><br />
+          اكتب دالة تحدد إذا كان الشخص طالب (أقل من 18) أو موظف (18 فأكثر)
+        </div>
+
+        <h3>الشرح الخوارزمي (Pseudocode):</h3>
+        <div class="pseudocode">
+          <strong>دالة</strong> فحص_الحالة(العمر)
+          <strong>ابدأ</strong>
+          <strong>اذا</strong> العمر < 18 <strong>اذاً</strong>
+          <strong>اطبع</strong> "أنت طالب"
+          <strong>والا</strong>
+          <strong>اطبع</strong> "أنت موظف"
+          <strong>نهاية الشرط</strong>
+          <strong>انتهى</strong>
+          <strong>نهاية الدالة</strong>
+
+          // البرنامج الرئيسي
+          <strong>اقرأ</strong> العمر <strong>من</strong> المستخدم
+          <strong>استدعي</strong> فحص_الحالة(العمر)
+        </div>
+
+        <div class="explanation">
+          <strong>📖 الشرح:</strong>
+          <ol>
+            <li>طلب إدخال العمر من المستخدم</li>
+            <li>تمرير العمر للدالة <code>فحص_الحالة</code></li>
+            <li>فحص شرطي: هل العمر أقل من 18؟</li>
+            <li>طباعة الحالة المناسبة</li>
+          </ol>
+        </div>
+
+        <div class="note">
+          <strong>💡 ملاحظة:</strong> هذه الدالة تستخدم <code>اقرأ</code> لأخذ
+          بيانات من المستخدم، ثم تعالجها
+        </div>
+      </div>
+
+      <div class="page-break"></div>
+
+      <!-- التمرين الخامس -->
+      <div class="exercise">
+        <h2>التمرين الخامس: دالة حساب المعدل</h2>
+
+        <div class="question">
+          <strong>❓ السؤال:</strong><br />
+          اكتب دالة تستقبل قائمة من الدرجات وتحسب المعدل
+        </div>
+
+        <h3>الشرح الخوارزمي (Pseudocode):</h3>
+        <div class="pseudocode">
+          <strong>دالة</strong> حساب_المعدل(الدرجات)
+          <strong>ابدأ</strong>
+          <strong>اعلن</strong> المجموع <strong>كـ</strong> رقم
+          <strong>اعلن</strong> المعدل <strong>كـ</strong> رقم // حساب المجموع
+          المجموع = <strong>جمع</strong>(الدرجات) // حساب المعدل المعدل =
+          المجموع / <strong>عدد_العناصر</strong>(الدرجات)
+
+          <strong>ارجع</strong> المعدل
+          <strong>انتهى</strong>
+          <strong>نهاية الدالة</strong>
+
+          // البرنامج الرئيسي قائمة_الدرجات = [85، 90، 78، 92، 88] النتيجة =
+          <strong>استدعي</strong> حساب_المعدل(قائمة_الدرجات)
+          <strong>اطبع</strong> "المعدل: " + النتيجة
+        </div>
+
+        <div class="explanation">
+          <strong>📖 الشرح:</strong>
+          <ol>
+            <li>تعريف متغير <code>المجموع</code> لحفظ مجموع الدرجات</li>
+            <li>حساب المجموع باستخدام دالة <code>جمع</code></li>
+            <li>قسمة المجموع على عدد العناصر للحصول على المعدل</li>
+            <li>إرجاع قيمة المعدل</li>
+          </ol>
+        </div>
+
+        <div class="steps">
+          <strong>🔢 مثال على التنفيذ:</strong>
+          <ul>
+            <li>الدرجات = [85، 90، 78، 92، 88]</li>
+            <li>المجموع = 85 + 90 + 78 + 92 + 88 = 433</li>
+            <li>المعدل = 433 ÷ 5 = 86.6</li>
+            <li>ارجع 86.6</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="page-break"></div>
+
+      <!-- التمرين السادس -->
+      <div class="exercise">
+        <h2>التمرين السادس: دالة فلترة المنتجات المخفضة</h2>
+
+        <div class="question">
+          <strong>❓ السؤال:</strong><br />
+          اكتب دالة تستقبل قائمة منتجات وترجع أسماء المنتجات التي سعرها أقل من
+          50
+        </div>
+
+        <h3>الشرح الخوارزمي (Pseudocode):</h3>
+        <div class="pseudocode">
+          <strong>دالة</strong> احصل_على_المنتجات_المخفضة(العناصر)
+          <strong>ابدأ</strong>
+          <strong>اعلن</strong> المخفضة <strong>كـ</strong> قائمة_فارغة
+
+          <strong>لكل</strong> عنصر <strong>في</strong> العناصر
+          <strong>نفذ</strong> <strong>اذا</strong> عنصر["السعر"] < 50
+          <strong>اذاً</strong> <strong>اضف</strong> عنصر["الاسم"]
+          <strong>الى</strong> المخفضة
+          <strong>نهاية الشرط</strong>
+          <strong>نهاية الحلقة</strong>
+
+          <strong>ارجع</strong> المخفضة
+          <strong>انتهى</strong>
+          <strong>نهاية الدالة</strong>
+
+          // البرنامج الرئيسي المنتجات = [ {"الاسم": "قميص"، "السعر": 45}،
+          {"الاسم": "بنطال"، "السعر": 70}، {"الاسم": "حذاء"، "السعر": 40} ]
+          النتيجة = <strong>استدعي</strong> احصل_على_المنتجات_المخفضة(المنتجات)
+          <strong>اطبع</strong> "المنتجات المخفضة: " + النتيجة
+        </div>
+
+        <div class="explanation">
+          <strong>📖 الشرح:</strong>
+          <ol>
+            <li>إنشاء قائمة فارغة <code>المخفضة</code> لحفظ النتائج</li>
+            <li>المرور على كل منتج في القائمة</li>
+            <li>فحص إذا كان سعر المنتج أقل من 50</li>
+            <li>إذا كان الشرط صحيح، إضافة اسم المنتج للقائمة</li>
+            <li>إرجاع قائمة المنتجات المخفضة</li>
+          </ol>
+        </div>
+
+        <div class="steps">
+          <strong>🔄 خطوات التنفيذ:</strong>
+          <ul>
+            <li>
+              <strong>المنتج الأول:</strong> قميص بسعر 45 → أقل من 50 → أضفه
+            </li>
+            <li>
+              <strong>المنتج الثاني:</strong> بنطال بسعر 70 → أكبر من 50 →
+              تجاوزه
+            </li>
+            <li>
+              <strong>المنتج الثالث:</strong> حذاء بسعر 40 → أقل من 50 → أضفه
+            </li>
+            <li><strong>النتيجة:</strong> ["قميص"، "حذاء"]</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="page-break"></div>
+
+      <!-- التمرين السابع -->
+      <div class="exercise">
+        <h2>التمرين السابع: دالة تقييم أداء الطلاب</h2>
+
+        <div class="question">
+          <strong>❓ السؤال:</strong><br />
+          اكتب دالة تستقبل قائمة طلاب وتقيم أداء كل طالب حسب درجته
+        </div>
+
+        <h3>الشرح الخوارزمي (Pseudocode):</h3>
+        <div class="pseudocode">
+          <strong>دالة</strong> مركز_الطلاب(الطلاب)
+          <strong>ابدأ</strong>
+          <strong>لكل</strong> طالب <strong>في</strong> الطلاب
+          <strong>نفذ</strong>
+          الاسم = طالب["الاسم"] الدرجة = طالب["الدرجة"]
+
+          <strong>اذا</strong> الدرجة >= 90 <strong>اذاً</strong>
+          <strong>اطبع</strong> الاسم + ": أداء ممتاز"
+          <strong>والا اذا</strong> الدرجة >= 75 <strong>اذاً</strong>
+          <strong>اطبع</strong> الاسم + ": أداء جيد"
+          <strong>والا اذا</strong> الدرجة >= 60 <strong>اذاً</strong>
+          <strong>اطبع</strong> الاسم + ": أداء مقبول"
+          <strong>والا</strong>
+          <strong>اطبع</strong> الاسم + ": أداء ضعيف"
+          <strong>نهاية الشرط</strong>
+          <strong>نهاية الحلقة</strong>
+          <strong>انتهى</strong>
+          <strong>نهاية الدالة</strong>
+
+          // البرنامج الرئيسي الطلاب = [ {"الاسم": "أحمد"، "الدرجة": 95}،
+          {"الاسم": "سارة"، "الدرجة": 78}، {"الاسم": "محمد"، "الدرجة": 65} ]
+
+          <strong>استدعي</strong> مركز_الطلاب(الطلاب)
+        </div>
+
+        <div class="explanation">
+          <strong>📖 الشرح:</strong>
+          <ol>
+            <li>المرور على كل طالب في القائمة</li>
+            <li>استخراج اسم ودرجة الطالب</li>
+            <li>استخدام <code>اذا-والا اذا-والا</code> المتسلسل للتقييم</li>
+            <li>طباعة اسم الطالب مع تقييمه</li>
+          </ol>
+        </div>
+
+        <div class="steps">
+          <strong>🎓 معايير التقييم:</strong>
+          <ul>
+            <li><strong>ممتاز:</strong> الدرجة ≥ 90</li>
+            <li><strong>جيد:</strong> الدرجة ≥ 75 و < 90</li>
+            <li><strong>مقبول:</strong> الدرجة ≥ 60 و < 75</li>
+            <li><strong>ضعيف:</strong> الدرجة < 60</li>
+          </ul>
+        </div>
+
+        <div class="steps">
+          <strong>📊 نتيجة التنفيذ:</strong>
+          <ul>
+            <li>أحمد: أداء ممتاز (95 ≥ 90)</li>
+            <li>سارة: أداء جيد (78 ≥ 75)</li>
+            <li>محمد: أداء مقبول (65 ≥ 60)</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="page-break"></div>
+
+      <!-- ملخص عام -->
+      <div class="exercise">
+        <h2>📚 ملخص مفاهيم الدوال</h2>
+
+        <div class="note">
+          <h3>1️⃣ مكونات الدالة الأساسية:</h3>
+          <ul>
+            <li><strong>الاسم:</strong> تعريف واضح للدالة</li>
+            <li><strong>المعاملات:</strong> المدخلات التي تستقبلها الدالة</li>
+            <li><strong>المعالجة:</strong> الكود الذي ينفذ داخل الدالة</li>
+            <li>
+              <strong>القيمة المرجعة:</strong> النتيجة التي ترجعها الدالة
+              (اختياري)
+            </li>
+          </ul>
+        </div>
+
+        <div class="explanation">
+          <h3>2️⃣ أنواع الدوال:</h3>
+          <ul>
+            <li><strong>دوال بدون معاملات:</strong> تنفذ مهمة ثابتة</li>
+            <li><strong>دوال مع معاملات:</strong> تستقبل مدخلات للمعالجة</li>
+            <li><strong>دوال بقيمة إرجاع:</strong> ترجع نتيجة للاستخدام</li>
+            <li><strong>دوال بدون قيمة إرجاع:</strong> تطبع النتائج مباشرة</li>
+          </ul>
+        </div>
+
+        <div class="steps">
+          <h3>3️⃣ القالب العام للدالة (Pseudocode):</h3>
+          <div class="pseudocode">
+            <strong>دالة</strong> اسم_الدالة(معامل1، معامل2، ...)
+            <strong>ابدأ</strong>
+            // تعريف المتغيرات
+            <strong>اعلن</strong> متغير <strong>كـ</strong> نوع // معالجة
+            البيانات // ... العمليات ... // إرجاع النتيجة (اختياري)
+            <strong>ارجع</strong> النتيجة
+            <strong>انتهى</strong>
+            <strong>نهاية الدالة</strong>
+          </div>
+        </div>
+
+        <div class="note">
+          <h3>💡 نصائح مهمة:</h3>
+          <ul>
+            <li>استخدم أسماء واضحة للدوال تعبر عن وظيفتها</li>
+            <li>قسّم البرنامج الكبير إلى دوال صغيرة</li>
+            <li>استخدم <code>ارجع</code> عندما تحتاج استخدام النتيجة لاحقاً</li>
+            <li>استخدم <code>اطبع</code> عندما تريد عرض النتيجة فقط</li>
+            <li>اختبر كل دالة بشكل منفصل قبل دمجها</li>
+          </ul>
+        </div>
+      </div>
+
+      <div
+        style="
+          text-align: center;
+          margin-top: 40px;
+          padding: 20px;
+          background: #f8f9fa;
+          border-radius: 5px;
+        "
+      >
+        <p style="font-size: 18px; color: #2c3e50">
+          <strong>✅ انتهاء التمارين</strong><br />
+          تمنياتي لكم بالتوفيق في تعلم البرمجة!
+        </p>
+      </div>
+    </div>
+  </body>
+</html>
